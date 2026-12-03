@@ -16,7 +16,7 @@ layout: default
 
 <section id="research" class="home-research">
   <div class="section-heading">
-    <span class="section-index">[01]</span>
+    <span class="section-index"></span>
     <h2>Research</h2>
   </div>
 
@@ -72,7 +72,7 @@ layout: default
 </section>
   <section class="home-lower">
     <div class="home-news-panel" id="news">
-      <div class="section-heading"><span class="section-index">[02]</span><h2>News</h2></div>
+      <div class="section-heading"><span class="section-index"></span><h2>News</h2></div>
       <div class="news-list">
         {% for article in site.data.news limit:5 %}
         <a class="news-row" href="{{ site.baseurl }}/news"><time>{{ article.date | date: "%d.%m.%y" }}</time><span>{{ article.headline }}</span><b>→</b></a>
@@ -81,7 +81,7 @@ layout: default
       <a class="card-link all-news" href="{{ site.baseurl }}/news">All news →</a>
     </div>
     <div class="contact-panel">
-      <div class="section-heading"><span class="section-index">[03]</span><h2>Contact</h2></div>
+      <div class="section-heading"><span class="section-index"></span><h2>Contact</h2></div>
       <div class="contact-content">
         <p><strong>Dr Meagan S. Oakley</strong><br>Dame Kathleen Ollerenshaw Research Fellow<br>Department of Chemistry<br>University of Manchester<br>Oxford Road<br>Manchester M13 9PL</p>
         <div class="contact-rule"></div>
