@@ -63,7 +63,7 @@ We use multiconfigurational quantum chemical methods for simulating X-ray absorp
 </p>
 
 <p>
-Coming soon.
+<a href=""><em>Journal of Physical Chemistry A</em></a>, <strong>2026</strong>, accepted.<br>
 </p>
 
 </div>
