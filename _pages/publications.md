@@ -8,7 +8,7 @@ permalink: /publications/
 ---
 # Publications
 
-<div style="margin: 25px 0 35px;">
+<div markdown="0" style="margin: 25px 0 35px;">
 
 <h2 style="margin: 0 0 25px; font-size: 26px; font-weight: 400; color: #704568;">
 HIGHLIGHTS
