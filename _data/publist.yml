@@ -4,11 +4,11 @@
   link:
    url: 
    display: J. Chem. Ed. 2026, accepted
-  highlight: 0
+  highlight: 1
 
 - title: "Influence of Dynamic Correlation on the X-ray Absorption Spectra of the Uranyl Ion"
   image: X-ray.png
-  authors: Alannah N. Francis, Lin H. Abhari,<strong>Meagan S. Oakley\*</strong>
+  authors: Alannah N. Francis, Lin H. Abhari, <strong>Meagan S. Oakley*</strong>
   link:
    url: 
    display: J. Phys. Chem. A, 2026, accepted
@@ -16,7 +16,7 @@
 
 - title: "Terminal Atom Effects on Magnetic Relaxation Rates in Uranium(V) Single-Molecule Magnets"
   image: ansmm.jpeg
-  authors: <strong>Meagan S. Oakley\*</strong>, Reece Q. Marsden, Nicholas F. Chilton\*
+  authors: <strong>Meagan S. Oakley*</strong>, Reece Q. Marsden, Nicholas F. Chilton*
   link:
    url: https://pubs.acs.org/inocaj/article/doi/10.1021/acs.inorgchem.6c04282/5459316/Terminal-Atom-Effects-on-Magnetic-Relaxation-Rates
    display: Inorg. Chem. 2026, 65, 44, 26101-26112
