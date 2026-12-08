@@ -1,5 +1,5 @@
 - title: "The Electron Ejector: Teaching the photoelectric effect with carnival games"
-  image: images/EE_TOC.png
+  image: EE_TOC.png
   authors: Reece Q. Marsden, Samilli Vasconcelos, Toby R. C. Thompson, Alannah N. Francis, Aaron E. Zidichouski, and <strong>Meagan S. Oakley∗</strong>
   link:
    url: 
@@ -7,7 +7,7 @@
   highlight: 1
 
 - title: "Influence of Dynamic Correlation on the X-ray Absorption Spectra of the Uranyl Ion"
-  image: images/X-ray.jpg
+  image: X-ray.jpg
   authors: Alannah N. Francis, Lin H. Abhari, <strong>Meagan S. Oakley*</strong>
   link:
    url: 
