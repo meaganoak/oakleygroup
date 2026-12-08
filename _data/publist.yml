@@ -1,5 +1,5 @@
 - title: "The Electron Ejector: Teaching the photoelectric effect with carnival games"
-  image: EE_TOC.png
+  image: images/EE_TOC.png
   authors: Reece Q. Marsden, Samilli Vasconcelos, Toby R. C. Thompson, Alannah N. Francis, Aaron E. Zidichouski, and <strong>Meagan S. Oakley∗</strong>
   link:
    url: 
@@ -7,7 +7,7 @@
   highlight: 1
 
 - title: "Influence of Dynamic Correlation on the X-ray Absorption Spectra of the Uranyl Ion"
-  image: X-ray.png
+  image: images/X-ray.png
   authors: Alannah N. Francis, Lin H. Abhari, <strong>Meagan S. Oakley*</strong>
   link:
    url: 
@@ -16,7 +16,7 @@
 
 - title: "Terminal Atom Effects on Magnetic Relaxation Rates in Uranium(V) Single-Molecule Magnets"
   image: ansmm.jpeg
-  authors: <strong>Meagan S. Oakley*</strong>, Reece Q. Marsden, Nicholas F. Chilton*
+  authors: <strong>Meagan S. Oakley&ast;</strong>, Reece Q. Marsden, Nicholas F. Chilton&ast;
   link:
    url: https://pubs.acs.org/inocaj/article/doi/10.1021/acs.inorgchem.6c04282/5459316/Terminal-Atom-Effects-on-Magnetic-Relaxation-Rates
    display: Inorg. Chem. 2026, 65, 44, 26101-26112
