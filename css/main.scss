@@ -332,3 +332,7 @@ html{scroll-behavior:smooth} body{background:var(--paper)!important;color:var(--
 #gridid a:hover {
   border-bottom-color: var(--purple);
 }
+
+/* Group logo in the header */
+.brand-logo{display:block;height:28px;width:auto;max-width:none}
+@media(max-width:760px){.brand-logo{height:24px}}
