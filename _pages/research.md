@@ -63,7 +63,7 @@ We use multiconfigurational quantum chemical methods for simulating X-ray absorp
 </p>
 
 <p>
-<a href=""><em>Journal of Physical Chemistry A</em></a>, <strong>2026</strong>, accepted.<br>
+<a href="https://pubs.acs.org/jpcafh/article/doi/10.1021/acs.jpca.6c05498/5493836/Influence-of-Dynamic-Correlation-on-the-X-ray?guestAccessKey=e16c4be6-141f-4696-97c5-90da8f2b6c30"><em>Journal of Physical Chemistry A</em></a>, <strong>2026</strong>, accepted.<br>
 </p>
 
 </div>
