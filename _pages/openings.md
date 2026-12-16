@@ -10,17 +10,17 @@ permalink: /vacancies
 
 We are always interested in hearing from enthusiastic students and researchers interested in joining the group. Below are a list of current opportunities and potential funding avenues.
 
-<div style="background: #efeee8; border: 1px solid #c9c9c1; padding: 30px 35px; margin: 25px 0 50px;">
+<div class="vacancy-card">
 
-<h2 style="margin: 0 0 25px; font-size: 26px; font-weight: 400; color: #704568;">
+<h2>
 CURRENT OPPORTUNITIES
 </h2>
 
-<h3 style="margin: 0 0 12px; font-size: 21px; font-weight: 400;">
+<h3>
 Open now: 3.5-year PhD position
 </h3>
 
-<p style="margin: 0;">
+<p>
 **Oct 2026:** I’m recruiting a fully funded UK PhD student to start in October 2027. You’ll use multiconfigurational quantum chemistry to simulate X-ray spectra of actinides in solution, with relevance to the nuclear fuel cycle. Applicants need at least a 2:1 or a master’s in Chemistry, Physics or a related discipline. Deadline: 18 December 2026. Please feel free to email me before applying. [Apply here](https://www.findaphd.com/phds/project/modelling-actinide-speciation-in-solution-with-multiconfigurational-quantum-chemistry-techniques/?p193231)
 </p>
 

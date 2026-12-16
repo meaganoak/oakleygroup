@@ -143,7 +143,7 @@ html{scroll-behavior:smooth} body{background:var(--paper)!important;color:var(--
 }/* TEAM PAGE */
 
 #team {
-  width: 100%;
+  width: auto;
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -336,3 +336,291 @@ html{scroll-behavior:smooth} body{background:var(--paper)!important;color:var(--
 /* Group logo in the header */
 .brand-logo{display:block;height:28px;width:auto;max-width:none}
 @media(max-width:760px){.brand-logo{height:24px}}
+
+/* ---------------------------------------
+   RESEARCH PAGE
+   --------------------------------------- */
+
+.research-intro {
+  margin: 25px 0 45px;
+  padding: 30px 35px;
+  border: 1px solid var(--line);
+  background: #efeee8;
+}
+
+.research-area {
+  margin: 25px 0;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.research-area:last-child {
+  margin-bottom: 45px;
+}
+
+.research-area-header {
+  padding: 25px 30px 10px;
+  border-bottom: 1px solid var(--soft-line);
+}
+
+.research-area-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--purple);
+}
+
+.research-columns {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+
+.research-area .research-columns {
+  padding: 25px 30px 30px;
+}
+
+.research-text {
+  flex: 1.7;
+}
+
+.research-text > p:first-child {
+  margin-top: 0;
+}
+
+.research-figure {
+  flex: 1;
+  text-align: center;
+}
+
+.research-intro .research-figure img {
+  width: 270px;
+  max-width: 100%;
+  height: auto;
+}
+
+.research-pubs {
+  margin: 15px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.research-area .nowrap {
+  white-space: nowrap;
+}
+
+/* Tablets and phones: figure above text, full width */
+@media (max-width: 960px) {
+
+  .research-columns {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+
+  .research-text,
+  .research-figure {
+    flex: none;
+    min-width: 0;
+  }
+
+  .research-figure {
+    order: -1;
+  }
+
+  .research-figure p {
+    margin: 0;
+  }
+
+  .research-intro .research-figure img {
+    width: 150px;
+  }
+
+  .research-text > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* Phones */
+@media (max-width: 760px) {
+
+  .site-main #textid:has(.research-intro) > h1 {
+    margin-top: 0;
+    font-size: 25px;
+  }
+
+  .research-intro {
+    margin: 20px 0 35px;
+    padding: 20px 18px;
+  }
+
+  .research-area-header {
+    padding: 16px 18px 12px;
+  }
+
+  .research-area-header h2 {
+    font-size: 19px;
+    line-height: 1.3;
+  }
+
+  .research-area .research-columns {
+    padding: 18px 18px 22px;
+  }
+
+  .research-pubs li {
+    padding: 7px 0;
+    line-height: 1.5;
+  }
+}
+
+/* Header menu ran off the side on portrait tablets (all pages) */
+@media (min-width: 761px) and (max-width: 880px) {
+  .site-nav {
+    gap: 13px;
+  }
+}
+
+/* ---------------------------------------
+   PUBLICATION AND VACANCY CARDS
+   --------------------------------------- */
+
+.publication-card {
+  display: flow-root;
+  margin: 0 0 25px;
+  padding: 25px 30px;
+  border: 1px solid var(--line);
+  background: #efeee8;
+}
+
+.publication-card > img {
+  float: left;
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 30px 20px 0;
+}
+
+.publication-card > p:first-of-type {
+  margin-top: 0;
+}
+
+.vacancy-card {
+  margin: 25px 0 50px;
+  padding: 30px 35px;
+  border: 1px solid var(--line);
+  background: #efeee8;
+}
+
+.vacancy-card h2 {
+  margin: 0 0 25px;
+  font-size: 26px;
+  color: var(--purple);
+}
+
+.vacancy-card h3 {
+  margin: 0 0 12px;
+  font-size: 21px;
+}
+
+.vacancy-card p {
+  margin: 0;
+}
+
+/* ---------------------------------------
+   PHONES: ALL PAGES
+   --------------------------------------- */
+
+@media (max-width: 760px) {
+
+  /* :not(#team) is needed to override the desktop padding */
+  .site-main > .col-sm-12:not(#team) {
+    padding: 30px 12px 55px;
+  }
+
+  .site-main #textid h1,
+  .site-main #gridid h1 {
+    font-size: 25px;
+  }
+
+  .site-main {
+    overflow-wrap: break-word;
+  }
+
+  .publication-card {
+    padding: 18px;
+  }
+
+  .publication-card > img {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 0 0 18px;
+  }
+
+  .publication-card > p:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .publication-list {
+    padding-left: 38px;
+  }
+
+  .publication-list li {
+    margin-bottom: 14px;
+  }
+
+  .vacancy-card {
+    margin: 20px 0 35px;
+    padding: 20px 18px;
+  }
+
+  .vacancy-card h2 {
+    margin-bottom: 18px;
+    font-size: 20px;
+  }
+
+  .vacancy-card h3 {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+
+  #textid ul {
+    padding-left: 22px;
+  }
+
+  #textid .research-pubs {
+    padding-left: 0;
+  }
+
+  /* People: photo beside the name, details underneath */
+  #team {
+    padding: 20px 12px 45px;
+  }
+
+  #team > div:first-child img {
+    width: 100%;
+    max-width: 100% !important;
+  }
+
+  #team .team-member-box {
+    width: auto;
+    margin-bottom: 16px;
+    padding: 18px;
+  }
+
+  #team .team-member-box img {
+    width: 100px !important;
+    margin: 0 16px 14px 0;
+  }
+
+  #team .team-member-box h4 {
+    font-size: 16px;
+    line-height: 1.35;
+  }
+
+  #team .team-member-box ul {
+    clear: both;
+    margin: 0;
+    padding-left: 20px;
+  }
+}

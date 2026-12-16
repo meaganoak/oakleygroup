@@ -8,13 +8,13 @@ permalink: /research
 
 # Theory-guided Interpretation of Actinide Spectroscopy and Electronic Structure
 
-<div style="background:#efeee8; border:1px solid #c9c9c1; padding:30px 35px; margin:25px 0 45px;">
+<div class="research-intro">
 
-<div style="display:flex; gap:35px; align-items:center;">
+<div class="research-columns">
 
-<div style="flex:1.7;">
+<div class="research-text">
 
-<p style="margin-top:0;">
+<p>
 Our research uses quantum chemistry methods to understand the electronic structure of f-element compounds; these exhibit complex electronic behaviour due to strong electron correlation and relativistic effects, making them among the most challenging systems in chemistry.
 </p>
 
@@ -24,10 +24,9 @@ We develop and apply advanced electronic structure methods to predict spectrosco
 
 </div>
 
-<div style="flex:1; text-align:center;">
+<div class="research-figure">
 <img src="/images/logopic/logopic_comp.png"
-     alt="Research overview"
-     style="width:270px; max-width:100%; height:auto;">
+     alt="Research overview">
 </div>
 
 </div>
@@ -38,23 +37,23 @@ We develop and apply advanced electronic structure methods to predict spectrosco
 
 <!-- ========================================================= -->
 
-<!-- 01 — X-RAY SPECTROSCOPY                                   -->
+<!-- X-RAY SPECTROSCOPY                                        -->
 
 <!-- ========================================================= -->
 
-<div style="background:#fbfaf6; border:1px solid #c9c9c1; margin:25px 0;">
+<div class="research-area">
 
-<div style="padding:25px 30px 10px; border-bottom:1px solid #dddcd5;">
-<h2 style="margin:0; font-size:22px; font-weight:400; color:#704568;">
-01 &nbsp; Computational X-ray Spectroscopy
+<div class="research-area-header">
+<h2>
+Computational <span class="nowrap">X-ray</span> Spectroscopy
 </h2>
 </div>
 
-<div style="display:flex; gap:35px; align-items:center; padding:25px 30px 30px;">
+<div class="research-columns">
 
-<div style="flex:1.7;">
+<div class="research-text">
 
-<p style="margin-top:0;">
+<p>
 We use multiconfigurational quantum chemical methods for simulating X-ray absorption and emission spectroscopies, enabling direct comparison with high-resolution experiments like resonant inelastic X-ray scattering.
 </p>
 
@@ -62,13 +61,13 @@ We use multiconfigurational quantum chemical methods for simulating X-ray absorp
 <strong>Selected publications</strong>
 </p>
 
-<p>
-<a href="https://pubs.acs.org/jpcafh/article/doi/10.1021/acs.jpca.6c05498/5493836/Influence-of-Dynamic-Correlation-on-the-X-ray?guestAccessKey=e16c4be6-141f-4696-97c5-90da8f2b6c30"><em>Journal of Physical Chemistry A</em></a>, <strong>2026</strong>, accepted.<br>
-</p>
+<ul class="research-pubs">
+<li><a href="https://pubs.acs.org/jpcafh/article/doi/10.1021/acs.jpca.6c05498/5493836/Influence-of-Dynamic-Correlation-on-the-X-ray?guestAccessKey=e16c4be6-141f-4696-97c5-90da8f2b6c30"><em>Journal of Physical Chemistry A</em></a>, <strong>2026</strong>, accepted.</li>
+</ul>
 
 </div>
 
-<div style="flex:1; text-align:center;">
+<div class="research-figure">
 <div class="science-window" style="width:420px; max-width:100%; margin:0 auto;">
 
 <div class="window-bar" style="display:table; width:100%; box-sizing:border-box;">
@@ -94,23 +93,23 @@ We use multiconfigurational quantum chemical methods for simulating X-ray absorp
 
 <!-- ========================================================= -->
 
-<!-- 02 — ELECTRONIC STRUCTURE                                 -->
+<!-- ELECTRONIC STRUCTURE                                      -->
 
 <!-- ========================================================= -->
 
-<div style="background:#fbfaf6; border:1px solid #c9c9c1; margin:25px 0;">
+<div class="research-area">
 
-<div style="padding:25px 30px 10px; border-bottom:1px solid #dddcd5;">
-<h2 style="margin:0; font-size:22px; font-weight:400; color:#704568;">
-02 &nbsp; Electronic Structure and Chemical Bonding
+<div class="research-area-header">
+<h2>
+Electronic Structure and Chemical Bonding
 </h2>
 </div>
 
-<div style="display:flex; gap:35px; align-items:center; padding:25px 30px 30px;">
+<div class="research-columns">
 
-<div style="flex:1.7;">
+<div class="research-text">
 
-<p style="margin-top:0;">
+<p>
 We use correlated electronic structure and density functional theory methods to investigate the nature of bonding across the lanthanide and actinide series.
 </p>
 
@@ -118,16 +117,16 @@ We use correlated electronic structure and density functional theory methods to 
 <strong>Selected publications</strong>
 </p>
 
-<p>
-<a href="https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15004087"><em>ChemRxiv</em></a>, 2026.<br>
-<a href="https://doi.org/10.1021/jacs.5c20785"><em>Journal of the American Chemical Society</em></a>, <strong>2026</strong>, <em>148</em>, 11758–11768.<br>
-<a href="https://doi.org/10.1021/acs.inorgchem.4c04503"><em>Inorganic Chemistry</em></a>, <strong>2025</strong>, <em>64</em>, 242–254.<br>
-<a href="https://doi.org/10.1021/jacs.3c12719"><em>Journal of the American Chemical Society</em></a>, <strong>2024</strong>, <em>146</em>, 4098–4111.
-</p>
+<ul class="research-pubs">
+<li><a href="https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15004087"><em>ChemRxiv</em></a>, 2026.</li>
+<li><a href="https://doi.org/10.1021/jacs.5c20785"><em>Journal of the American Chemical Society</em></a>, <strong>2026</strong>, <em>148</em>, 11758–11768.</li>
+<li><a href="https://doi.org/10.1021/acs.inorgchem.4c04503"><em>Inorganic Chemistry</em></a>, <strong>2025</strong>, <em>64</em>, 242–254.</li>
+<li><a href="https://doi.org/10.1021/jacs.3c12719"><em>Journal of the American Chemical Society</em></a>, <strong>2024</strong>, <em>146</em>, 4098–4111.</li>
+</ul>
 
 </div>
 
-<div style="flex:1; text-align:center;">
+<div class="research-figure">
 
 <div class="science-window" style="width:420px; max-width:100%; margin:0 auto;">
 
@@ -154,23 +153,23 @@ We use correlated electronic structure and density functional theory methods to 
 
 <!-- ========================================================= -->
 
-<!-- 03 — MAGNETISM                                            -->
+<!-- MAGNETISM                                                 -->
 
 <!-- ========================================================= -->
 
-<div style="background:#fbfaf6; border:1px solid #c9c9c1; margin:25px 0 45px;">
+<div class="research-area">
 
-<div style="padding:25px 30px 10px; border-bottom:1px solid #dddcd5;">
-<h2 style="margin:0; font-size:22px; font-weight:400; color:#704568;">
-03 &nbsp; Magnetism of f-Element Complexes
+<div class="research-area-header">
+<h2>
+Magnetism of <span class="nowrap">f-Element</span> Complexes
 </h2>
 </div>
 
-<div style="display:flex; gap:35px; align-items:center; padding:25px 30px 30px;">
+<div class="research-columns">
 
-<div style="flex:1.7;">
+<div class="research-text">
 
-<p style="margin-top:0;">
+<p>
 We combine electronic structure theory with experiment to understand magnetic anisotropy and magnetic relaxation mechanisms of f-element systems.
 </p>
 
@@ -178,16 +177,16 @@ We combine electronic structure theory with experiment to understand magnetic an
 <strong>Selected publications</strong>
 </p>
 
-<p>
-<a href="https://doi.org/10.1021/acs.inorgchem.6c04282"><em>Inorganic Chemistry</em></a>, <strong>2026</strong>, <em>65</em> (44), 26101-26112.<br>
-<a href="https://doi.org/10.1021/jacs.5c13255"><em>Journal of the American Chemical Society</em></a>, <strong>2026</strong>, <em>148</em>, 2942–2953.<br>
-<a href="https://doi.org/10.1021/acs.inorgchem.6c01375"><em>Inorganic Chemistry</em></a>, <strong>2026</strong>, <em>65</em>, 12541–12556.<br>
-<a href="https://doi.org/10.1039/D3SC06175B"><em>Chemical Science</em></a>, <strong>2024</strong>, <em>15</em>, 3003–3010.
-</p>
+<ul class="research-pubs">
+<li><a href="https://doi.org/10.1021/acs.inorgchem.6c04282"><em>Inorganic Chemistry</em></a>, <strong>2026</strong>, <em>65</em> (44), 26101-26112.</li>
+<li><a href="https://doi.org/10.1021/jacs.5c13255"><em>Journal of the American Chemical Society</em></a>, <strong>2026</strong>, <em>148</em>, 2942–2953.</li>
+<li><a href="https://doi.org/10.1021/acs.inorgchem.6c01375"><em>Inorganic Chemistry</em></a>, <strong>2026</strong>, <em>65</em>, 12541–12556.</li>
+<li><a href="https://doi.org/10.1039/D3SC06175B"><em>Chemical Science</em></a>, <strong>2024</strong>, <em>15</em>, 3003–3010.</li>
+</ul>
 
 </div>
 
-<div style="flex:1; text-align:center;">
+<div class="research-figure">
 
 <div class="science-window" style="width:420px; max-width:100%; margin:0 auto;">
 
@@ -211,4 +210,3 @@ We combine electronic structure theory with experiment to understand magnetic an
 </div>
 
 </div>
-
